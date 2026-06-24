@@ -1,0 +1,11 @@
+height: 13172
+width: 10200
+blips:
+  - x: 0
+    y: 0
+    name: Origin
+    description: The origin of the world.
+  - x: 1
+    y: 1
+    name: Another
+    description: Another point.
